@@ -83,7 +83,9 @@ BookNest/
 - Improved knowledge of website structure and user interface design.
 
 ## Author
-**Name:** Aishwarya
+**Name:** Aishwarya\
+**Project:** Online BOOkStore Interface\
+**Technology:** HTML and CSS
 
 ## License
 This project is created for educational purposes as part of a Web Development Mini Project.
